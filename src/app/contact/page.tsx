@@ -124,9 +124,9 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section className="bg-green-100 border-2 border-gray-400 py-16 lg:py-24 text-center w-full">
         <div className="container mx-auto px-4 lg:px-8">
-          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">Contact Us</h1>
+          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">Contact the Nexgen CBG Desk</h1>
           <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-            Get in touch with us for inquiries, partnerships, or franchise opportunities
+            Discuss Bio-CNG plants, pump franchises, or waste-to-wealth partnerships with our team
           </p>
         </div>
       </section>

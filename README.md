@@ -30,6 +30,10 @@ Create a `.env.local` file in the project root:
 # Database (Neon Postgres)
 DATABASE_URL="postgresql://user:password@host/database?sslmode=require"
 
+# JWT Secret for Authentication
+# Generate a strong random string: openssl rand -base64 32
+JWT_SECRET="your-super-secret-jwt-key-change-this-in-production"
+
 # Google Sheets (optional - for contact form real-time viewing)
 GOOGLE_SHEET_ID="your-sheet-id"
 GOOGLE_SHEET_RANGE="Sheet1!A:F"
@@ -39,7 +43,8 @@ GOOGLE_SHEET_RANGE="Sheet1!A:F"
 
 1. Get your PostgreSQL connection string from Neon (or any Postgres provider)
 2. Add it to `.env.local` as `DATABASE_URL`
-3. Run `npm run db:push` to create the database tables
+3. Add `JWT_SECRET` to `.env.local` (generate with: `openssl rand -base64 32`)
+4. Run `npm run db:push` to create the database tables (including users table)
 
 ### 3. Google Sheets Setup (Optional)
 
@@ -82,10 +87,12 @@ npm run db:generate  # Generate Prisma Client
 
 ## 🎯 Features
 
+- **User Authentication** - Login/Register with JWT tokens and secure password hashing
 - **Contact Form** - Saves to database + Google Sheets
 - **Franchise Applications** - Saves to database
 - **Responsive Design** - Works on all devices
 - **Form Validation** - Client and server-side validation
+- **Login Modal** - Quick login access from homepage
 
 ## 🚢 Deployment (Vercel)
 
@@ -93,6 +100,7 @@ npm run db:generate  # Generate Prisma Client
 2. Import project in Vercel
 3. Add environment variables in Vercel dashboard:
    - `DATABASE_URL`
+   - `JWT_SECRET` (required for authentication)
    - `GOOGLE_SHEET_ID` (optional)
    - `GOOGLE_SHEET_RANGE` (optional)
    - `GOOGLE_SERVICE_ACCOUNT_JSON` (for Google Sheets, paste entire JSON as single line)
@@ -111,7 +119,9 @@ That's it! Vercel will handle the rest.
 - **TypeScript** - Type safety
 - **Tailwind CSS** - Styling
 - **Prisma** - Database ORM
-- **PostgreSQL** - Database
+- **PostgreSQL** - Database (Neon)
+- **JWT Authentication** - Secure user authentication
+- **bcryptjs** - Password hashing
 - **Google Sheets API** - Real-time form viewing
 
 ---

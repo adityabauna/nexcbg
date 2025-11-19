@@ -11,56 +11,56 @@ export default function ProductsPage() {
   const mainProducts = [
     {
       title: 'CBG Manufacturing Plant',
-      desc: 'State-of-the-art Compressed Biogas manufacturing facilities that transform organic waste into clean, renewable energy. Our CBG plants utilize advanced anaerobic digestion technology to produce high-quality biogas.',
+      desc: 'State-of-the-art Compressed Biogas facilities that transform organic waste into clean fuel with Nexgen\'s anaerobic digestion IP.',
       image: '/CBG-Plant.jpg',
       features: [
         'Organic Waste Processing',
         'Anaerobic Digestion Technology',
         'Biogas Compression',
-        'Quality Control Systems',
-        'Automated Operations',
+        'Gas Upgrading Systems',
+        'Digital Monitoring',
       ],
       benefits: [
         'Reduces carbon emissions',
-        'Converts waste to energy',
-        'Sustainable fuel source',
-        'Government incentives available',
+        'Converts waste to wealth',
+        'Qualifies for SATAT/GAINS incentives',
+        'Stable, bankable output',
       ],
     },
     {
-      title: 'CBG Retail Outlet (Pump)',
-      desc: 'Franchise opportunities for CBG retail outlets across India. Join our network of Bio-CNG/CBG pumps and provide clean, renewable fuel to vehicles. We offer complete support from setup to operations.',
+      title: 'Bio-CNG Pump Franchise',
+      desc: 'Join our Bio-CNG/CBG retail network with DODO-model outlets, training, and guaranteed product supply.',
       image: '/CBG-Retail.jpg',
       features: [
         'Franchise Support',
         'Training Programs',
         'Marketing Assistance',
         'Supply Chain Management',
-        'Technology Integration',
+        'Smart POS Integration',
       ],
       benefits: [
         'Proven business model',
-        'Growing market demand',
-        'Government support',
-        'Sustainable business',
+        'Growing fleet demand',
+        'Nationwide branding',
+        'Recurring revenue streams',
       ],
     },
     {
-      title: 'Green Diesel Retail Outlet',
-      desc: 'Eco-friendly renewable diesel retail outlets for sustainable transportation. Our green diesel is produced from renewable sources and offers a cleaner alternative to traditional diesel fuel.',
+      title: 'CBG Logistics & Bottling Hub',
+      desc: 'Mother-daughter cascade systems, bottling skids, and microgrid solutions for seamless distribution.',
       image: '/Green-Diesel.jpg',
       features: [
-        'Renewable Diesel Supply',
-        'Modern Infrastructure',
-        'Customer Service Excellence',
-        'Environmental Compliance',
-        'Quality Assurance',
+        'Cylinder Cascades',
+        'Bottling Skids',
+        'Fleet Management',
+        'Safety Compliance',
+        'Dispatch Tracking',
       ],
       benefits: [
-        'Lower emissions',
-        'Better fuel efficiency',
-        'Renewable source',
-        'Market growth potential',
+        'Rapid market rollout',
+        'Serves city gas & industries',
+        'High asset utilization',
+        'Scalable network model',
       ],
     },
   ];
@@ -87,14 +87,14 @@ export default function ProductsPage() {
   const franchiseActions = [
     {
       title: 'Apply Now',
-      description: 'Share land details and business interests to begin the franchise screening.',
+      description: 'Share land details, feedstock belt, and investment plans to begin the CBG screening.',
       cta: 'Apply Online',
       href: '/contact',
       icon: '🖱️',
     },
     {
       title: 'Application Form',
-      description: 'Download the detailed DODO model documentation and investment guide.',
+      description: 'Download the DODO Bio-CNG pump kit with capex, layouts, and compliance checklist.',
       cta: 'Download PDF',
       href: '/docs/Nexgen-Franchise.pdf',
       icon: '📄',
@@ -103,19 +103,19 @@ export default function ProductsPage() {
 
   const businessSectors = [
     {
-      title: 'Biofuels',
-      desc: 'Transform organic waste to clean energy through advanced biofuel production technologies.',
-      products: ['CBG', 'Biodiesel', 'Bioethanol', 'Biomass Pellets']
+      title: 'CBG Manufacturing',
+      desc: 'Turnkey plants that produce pipeline-grade Bio-CNG and organic manure.',
+      products: ['Feedstock Supply', 'Digester Blocks', 'Upgrading Units', 'Bio-manure']
     },
     {
-      title: 'Electric Vehicles',
-      desc: 'EV technology and charging infrastructure solutions for the future of transportation.',
-      products: ['EV Charging Stations', 'Battery Solutions', 'Fleet Management', 'EV Services']
+      title: 'Retail & Mobility',
+      desc: 'Nexgen-branded Bio-CNG pumps and fleet fueling hubs.',
+      products: ['DODO Pumps', 'Mother Stations', 'Fleet Programs', 'Digital POS']
     },
     {
-      title: 'Water Bottling',
-      desc: 'Responsible water management and bottling solutions with focus on quality and sustainability.',
-      products: ['Bottled Water', 'Water Treatment', 'Quality Control', 'Distribution']
+      title: 'Distribution & Alliances',
+      desc: 'Cylinder logistics, industry tie-ups, and city gas integrations.',
+      products: ['Cascade Trucks', 'Industrial Offtake', 'CGD Tie-ins', 'AMCs']
     }
   ];
 
@@ -126,9 +126,9 @@ export default function ProductsPage() {
       {/* Hero Section */}
       <section className="bg-green-100 border-2 border-gray-400 py-16 lg:py-24 text-center w-full">
         <div className="container mx-auto px-4 lg:px-8">
-          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">Our Products</h1>
+          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">CBG Bio-Gas Portfolio</h1>
           <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-            Innovative renewable energy solutions for a sustainable future
+            Integrated products spanning CBG production, retail, and distribution
           </p>
         </div>
       </section>
@@ -249,7 +249,7 @@ export default function ProductsPage() {
       {/* Business Sectors */}
       <section className="bg-white border-2 border-gray-400 py-16 w-full">
         <div className="container mx-auto px-4 lg:px-8">
-          <h2 className="text-3xl font-bold mb-8 text-center text-gray-800">Business Sectors</h2>
+          <h2 className="text-3xl font-bold mb-8 text-center text-gray-800">CBG Business Verticals</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {businessSectors.map((sector, idx) => (
               <div

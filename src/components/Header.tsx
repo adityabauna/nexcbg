@@ -11,8 +11,8 @@ const callButtons = [
 ];
 
 const actionButtons = [
-  { label: 'Apply Now', href: '/contact' },
-  { label: 'Contact Us', href: '/contact#contact-form' },
+  { label: 'Build a CBG Plant', href: '/products' },
+  { label: 'Launch a Bio-CNG Pump', href: '/contact#contact-form' },
 ];
 
 export default function Header() {

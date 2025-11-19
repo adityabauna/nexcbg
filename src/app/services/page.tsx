@@ -8,61 +8,61 @@ import { useState } from 'react';
 export default function ServicesPage() {
   const [hoveredService, setHoveredService] = useState<number | null>(null);
   const turnkeySteps = [
-    'Concept development and research',
-    'Design and permissions',
-    'Equipment supply and installation',
-    'Commissioning',
-    'Biological services',
+    'Feedstock survey & business case',
+    'Design, approvals, and financial closure',
+    'EPC execution with equipment sourcing',
+    'Dry & wet commissioning with QA',
+    'Operations biology and franchise onboarding',
   ];
 
   const services = [
     {
-      title: 'Design & Engineering',
-      desc: 'Comprehensive design and engineering services for CBG plants, EV charging infrastructure, and water bottling facilities. Our expert team ensures optimal design for maximum efficiency and sustainability.',
+      title: 'Feedstock & Aggregation',
+      desc: 'Cluster-level biomass audits, farmer onboarding, and logistics planning to secure consistent organic input.',
+      icon: '🌾',
+      features: ['Residue Mapping', 'MoUs with FPOs', 'Logistics Routing', 'Moisture Management']
+    },
+    {
+      title: 'Engineering & Permitting',
+      desc: 'Detailed engineering, DPRs, and regulatory filings to keep CBG plants approval-ready.',
       icon: '📐',
-      features: ['Plant Layout Design', 'Process Engineering', 'Structural Design', 'Electrical Systems']
+      features: ['Process Design', 'Civil & MEP', 'Statutory Clearances', 'Financial Models']
     },
     {
-      title: 'Inspection',
-      desc: 'Rigorous inspection services to ensure quality, safety, and compliance with industry standards. We conduct thorough inspections at every stage of project development.',
-      icon: '🔍',
-      features: ['Quality Assurance', 'Safety Compliance', 'Regulatory Standards', 'Performance Testing']
-    },
-    {
-      title: 'Testing',
-      desc: 'Advanced testing and validation services for all our energy solutions. We ensure optimal performance and reliability through comprehensive testing protocols.',
+      title: 'Process Biology & QA',
+      desc: 'Lab-backed inoculum, digester health checks, and gas quality benchmarking for peak yields.',
       icon: '🧪',
-      features: ['Performance Testing', 'Efficiency Analysis', 'Quality Control', 'System Validation']
+      features: ['Substrate Testing', 'Microbial Cultures', 'Gas Analysis', 'Performance Audits']
     },
     {
-      title: 'Procurement',
-      desc: 'Streamlined procurement services for equipment, materials, and components. We leverage our network to source high-quality materials at competitive prices.',
-      icon: '📦',
-      features: ['Equipment Sourcing', 'Vendor Management', 'Quality Materials', 'Cost Optimization']
-    },
-    {
-      title: 'Commissioning',
-      desc: 'Professional commissioning services to ensure smooth startup and optimal operation of all facilities. Our team ensures everything runs perfectly from day one.',
-      icon: '⚙️',
-      features: ['System Startup', 'Performance Optimization', 'Staff Training', 'Documentation']
-    },
-    {
-      title: 'Distribution',
-      desc: 'Efficient distribution network for CBG, green diesel, and other renewable energy products. We ensure reliable supply chains across India.',
-      icon: '🚚',
-      features: ['Supply Chain Management', 'Logistics Solutions', 'Retail Network', 'Distribution Centers']
-    },
-    {
-      title: 'Marketing & Branding',
-      desc: 'Comprehensive marketing and branding services to establish your presence in the renewable energy market. We help build strong brand identity and market reach.',
-      icon: '📢',
-      features: ['Brand Development', 'Digital Marketing', 'Market Research', 'Customer Engagement']
-    },
-    {
-      title: 'Field Construction',
-      desc: 'Expert field construction services with focus on quality, safety, and timely completion. Our experienced team handles all aspects of on-site construction.',
+      title: 'Procurement & Construction',
+      desc: 'Centralized sourcing plus on-site construction management aligned to Nexgen specifications.',
       icon: '🏗️',
-      features: ['Site Preparation', 'Construction Management', 'Quality Control', 'Project Delivery']
+      features: ['OEM Partnerships', 'Supply Chain Tracking', 'Site Execution', 'HSE Compliance']
+    },
+    {
+      title: 'Commissioning & Training',
+      desc: 'Structured SAT/FAT, SOP documentation, and crew training to hand over ready-to-run assets.',
+      icon: '⚙️',
+      features: ['Dry/Wet Runs', 'O&M Manuals', 'Control Room Setup', 'Skill Development']
+    },
+    {
+      title: 'Distribution Logistics',
+      desc: 'Mother-daughter cascades, trucking, and dispatch management for urban and industrial demand.',
+      icon: '🚚',
+      features: ['Route Optimization', 'Cylinder Banks', 'Fleet Contracts', 'Inventory Visibility']
+    },
+    {
+      title: 'Branding & Demand',
+      desc: 'Marketing playbooks, digital campaigns, and local activations for Bio-CNG adoption.',
+      icon: '📢',
+      features: ['Brand Assets', 'Retail Promotions', 'Digital Presence', 'Lead Funnels']
+    },
+    {
+      title: 'Retail Operations Support',
+      desc: 'DODO-model guidance, CRM systems, and uptime monitoring for every Nexgen Bio-CNG pump.',
+      icon: '🛠️',
+      features: ['Retail SOPs', 'Staff Training', 'Payment Systems', 'Service SLAs']
     }
   ];
 
@@ -73,9 +73,9 @@ export default function ServicesPage() {
       {/* Hero Section */}
       <section className="bg-green-100 border-2 border-gray-400 py-16 lg:py-24 text-center w-full">
         <div className="container mx-auto px-4 lg:px-8">
-          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">Our Services</h1>
+          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">CBG Bio-Gas Services</h1>
           <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-            Comprehensive solutions for renewable energy projects from design to distribution
+            Turnkey solutions covering every link in the Compressed Biogas value chain
           </p>
         </div>
       </section>
@@ -157,19 +157,19 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                title: 'CBG Plant Services',
-                desc: 'Complete solutions for Compressed Biogas plants including design, construction, commissioning, and operations support.',
-                services: ['Plant Design', 'Construction', 'Commissioning', 'Operations & Maintenance']
+                title: 'CBG Plant Delivery',
+                desc: 'Design-to-commissioning ownership for 25–100 TPD CBG facilities with assured gas specs.',
+                services: ['DPR & Approvals', 'EPC & QA', 'Commissioning', 'O&M Transition']
               },
               {
-                title: 'EV Infrastructure',
-                desc: 'Comprehensive services for electric vehicle charging infrastructure development and management.',
-                services: ['Charging Station Design', 'Installation', 'Network Management', 'Maintenance']
+                title: 'Bio-CNG Retail Enablement',
+                desc: 'DODO model support for Nexgen-branded pumps, daughter stations, and cascade distribution.',
+                services: ['Retail Layout', 'Licensing', 'Brand Toolkits', 'CRM & Billing']
               },
               {
-                title: 'Water Management',
-                desc: 'Expert services for water bottling facilities and water management solutions.',
-                services: ['Facility Design', 'Quality Control', 'Distribution', 'Compliance']
+                title: 'Waste Collection Alliances',
+                desc: 'Village-level biomass aggregation programs matched with digital tracking and incentives.',
+                services: ['Feedstock Incentives', 'Farmer Programs', 'Transport Planning', 'Sustainability Audits']
               }
             ].map((category, idx) => (
               <div
@@ -198,11 +198,11 @@ export default function ServicesPage() {
           <h2 className="text-3xl font-bold mb-8 text-center text-gray-800">Our Service Process</h2>
           <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
             {[
-              { step: '1', title: 'Consultation', desc: 'Understanding your needs' },
-              { step: '2', title: 'Planning', desc: 'Design & strategy development' },
-              { step: '3', title: 'Execution', desc: 'Implementation & construction' },
-              { step: '4', title: 'Testing', desc: 'Quality assurance & validation' },
-              { step: '5', title: 'Support', desc: 'Ongoing maintenance & service' }
+              { step: '1', title: 'Feedstock Audit', desc: 'Identify agri/MSW streams & logistics' },
+              { step: '2', title: 'DPR & Financing', desc: 'Techno-commercial modeling & approvals' },
+              { step: '3', title: 'EPC Execution', desc: 'Civil, mechanical, and utilities build-out' },
+              { step: '4', title: 'Commissioning & QA', desc: 'Dry/wet runs plus gas quality validation' },
+              { step: '5', title: 'Retail & Logistics', desc: 'Pump onboarding and cascade dispatch' }
             ].map((process, idx) => (
               <div
                 key={idx}
@@ -222,10 +222,9 @@ export default function ServicesPage() {
       {/* CTA Section */}
       <section className="bg-green-50 border-2 border-gray-400 py-16 text-center w-full">
         <div className="container mx-auto px-4 lg:px-8">
-          <h2 className="text-3xl font-bold mb-4 text-gray-800">Ready to Get Started?</h2>
+          <h2 className="text-3xl font-bold mb-4 text-gray-800">Ready to Launch a CBG Project?</h2>
           <p className="text-gray-700 mb-6 max-w-2xl mx-auto">
-            Contact us today to discuss your renewable energy project requirements. 
-            Our expert team is ready to provide comprehensive solutions tailored to your needs.
+            Share your land, feedstock belt, or retail ambition. The Nexgen team will map out an end-to-end Bio-CNG plan tailored to your region.
           </p>
           <a
             href="/contact"

@@ -13,9 +13,9 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="bg-green-100 border-2 border-gray-400 py-16 lg:py-24 text-center w-full">
         <div className="container mx-auto px-4 lg:px-8">
-          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">About Nexgen Energia</h1>
+          <h1 className="text-4xl lg:text-5xl font-bold mb-4 text-gray-800">About Nexgen Energia CBG</h1>
           <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-            Pioneering sustainable energy solutions for a cleaner, greener future
+            India&apos;s fastest-growing Bio-CNG franchise powering waste-to-wealth ecosystems
           </p>
         </div>
       </section>
@@ -27,18 +27,16 @@ export default function AboutPage() {
             <div>
               <h2 className="text-3xl font-bold mb-6 text-gray-800">Our Story</h2>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                Nexgen Energia Ltd. is India's fastest-growing energy company, dedicated to revolutionizing 
-                the renewable energy sector. We specialize in offering Bio-CNG Pump/CBG Pump Franchise and 
-                Dealership opportunities, along with Bio Gas/CNG retail outlets across India.
+                Nexgen Energia Ltd. leads India&apos;s CBG bio-gas revolution with franchise-first business models
+                that empower entrepreneurs to own Bio-CNG pumps and plants with complete turnkey backing.
               </p>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                Our diverse portfolio encompasses biofuels, electric vehicles, and water bottling manufacturing, 
-                creating a holistic and sustainable approach to energy production, transportation, and water management.
+                We focus on converting organic residue into compressed biogas, deploying integrated networks of
+                CBG manufacturing hubs, daughter stations, and branded retail outlets spanning Pan-India corridors.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                With years of experience, we have developed deep knowledge and expertise in transforming organic 
-                waste into clean energy, driving the transition towards a cleaner transportation ecosystem, and 
-                delivering responsible water management solutions.
+                By pairing engineering depth with local farmer partnerships, we help communities monetize waste,
+                decarbonize transport fleets, and expand access to reliable clean fuel.
               </p>
             </div>
             <div className="relative h-64 lg:h-96 rounded-2xl overflow-hidden border-2 border-gray-200 shadow-lg">
@@ -62,18 +60,15 @@ export default function AboutPage() {
             <div className="p-6 border-2 border-green-200 rounded-lg hover:border-green-500 transition-all duration-300">
               <h3 className="text-2xl font-bold mb-4 text-green-700">Our Vision</h3>
               <p className="text-gray-700 leading-relaxed">
-                We envision a sustainable future where renewable energy and responsible water management are 
-                integral to global progress. Our vision is to be a driving force in the transition towards 
-                a carbon-neutral economy, where clean energy solutions power communities and industries worldwide.
+                Build the most trusted CBG network in India where every district converts local organics into
+                reliable Bio-CNG for mobility, agriculture, and industry.
               </p>
             </div>
             <div className="p-6 border-2 border-green-200 rounded-lg hover:border-green-500 transition-all duration-300">
               <h3 className="text-2xl font-bold mb-4 text-green-700">Our Mission</h3>
               <p className="text-gray-700 leading-relaxed">
-                To be a driving force in the transition towards a sustainable future, focusing on biofuels, 
-                electric vehicles, and responsible water management. We are committed to delivering exceptional 
-                solutions and experiences to our clients while contributing to environmental conservation and 
-                reducing carbon emissions.
+                Provide turnkey CBG plants and Bio-CNG pump franchises that simplify permitting, engineering,
+                offtake, and branding so partners can scale waste-to-wealth ventures faster.
               </p>
             </div>
           </div>
@@ -88,17 +83,17 @@ export default function AboutPage() {
             {[
               {
                 title: 'Sustainability',
-                desc: 'Committed to environmental conservation and sustainable practices in all our operations.',
+                desc: 'Every CBG plant diverts organic waste from burning or landfills and turns it into low-carbon fuel.',
                 icon: '🌱'
               },
               {
                 title: 'Innovation',
-                desc: 'Leveraging advanced technologies to transform waste into clean, renewable energy sources.',
+                desc: 'Advanced digestion, bottling, and retail tech keep our Bio-CNG supply chain always-on.',
                 icon: '💡'
               },
               {
                 title: 'Excellence',
-                desc: 'Delivering exceptional quality and service in every project and partnership we undertake.',
+                desc: 'Franchise partners rely on our EPC rigor, compliance playbooks, and 24/7 support.',
                 icon: '⭐'
               }
             ].map((value, idx) => (
@@ -144,10 +139,10 @@ export default function AboutPage() {
       {/* CTA Section */}
       <section className="py-16 w-full">
         <div className="container mx-auto px-4 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold mb-4 text-gray-800">Join Us in Building a Sustainable Future</h2>
+          <h2 className="text-3xl font-bold mb-4 text-gray-800">Build India&apos;s CBG Bio-Gas Future</h2>
           <p className="text-gray-700 mb-6 max-w-2xl mx-auto">
-            Partner with Nexgen Energia and be part of India's renewable energy revolution. 
-            Explore franchise opportunities and contribute to a cleaner, greener tomorrow.
+            Partner with Nexgen Energia to launch a Bio-CNG pump or CBG plant with proven feedstock programs,
+            EPC support, and national branding.
           </p>
           <div className="flex justify-center gap-4 flex-wrap">
             <Link
