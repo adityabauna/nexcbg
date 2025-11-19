@@ -1,6 +1,6 @@
-# Nexgen Energia Website
+# Nexgen Energia CBG Website
 
-A Next.js website for Nexgen Energia - India's fastest-growing renewable energy company. Features contact forms, franchise applications, and real-time data syncing with Google Sheets.
+A Next.js experience for Nexgen Energia’s Bio-CNG (CBG) franchise network — showcasing waste-to-wealth plants, Bio-CNG pump launches, partner onboarding, and live lead capture integrated with Google Sheets.
 
 ## 🚀 Quick Start
 
@@ -87,12 +87,12 @@ npm run db:generate  # Generate Prisma Client
 
 ## 🎯 Features
 
-- **User Authentication** - Login/Register with JWT tokens and secure password hashing
-- **Contact Form** - Saves to database + Google Sheets
-- **Franchise Applications** - Saves to database
-- **Responsive Design** - Works on all devices
-- **Form Validation** - Client and server-side validation
-- **Login Modal** - Quick login access from homepage
+- **CBG-first storytelling** – Hero, products, services, and CTAs focus on Bio-CNG plants, pumps, and distribution.
+- **User Authentication** – Login/Register with JWT tokens and secure password hashing.
+- **Contact & Franchise Forms** – Store submissions in Postgres and optionally mirror to Google Sheets.
+- **Turnkey Service Grid** – Feedstock audits through retail operations for Compressed Biogas delivery.
+- **Responsive Design** – Tailwind-powered layouts optimized for desktop/tablet/mobile.
+- **Login Modal** – Quick access to gated resources from any page.
 
 ## 🚢 Deployment (Vercel)
 
